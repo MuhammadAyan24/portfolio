@@ -1,0 +1,8 @@
+node_modules
+.dist
+/dist
+apps/**/dist
+.env
+.env.*
+apps/server/uploads
+.DS_Store
